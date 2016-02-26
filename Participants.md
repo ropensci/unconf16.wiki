@@ -13,6 +13,7 @@
 * Jeff Leek: :computer: [jtleek](https://github.com/jtleek), :bird: [jtleek](https://twitter.com/jtleek)
 * Jenny Bryan: :computer: [jennybc](https://github.com/jennybc), :bird: [JennyBryan](https://twitter.com/JennyBryan)
 * Jeroen Ooms: :computer: [jeroenooms](https://github.com/jeroenooms), :bird: [opencpu](https://twitter.com/opencpu)
+* Jillian Dunic: :computer: [jdunic](https://github.com/jdunic), :bird: [jdunic](https://twitter.com/jdunic)
 * Jim Hester: :computer: [jimhester](https://github.com/jimhester), :bird: [the_belal](https://twitter.com/the_belal)
 * JJ Allaire: :computer: [jjallaire](https://github.com/jjallaire)
 * Joe Cheng: :computer: [jcheng5](https://github.com/jcheng5), :bird: [jcheng](https://twitter.com/jcheng)
