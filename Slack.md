@@ -10,3 +10,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 * Thomas <thosjleeper@gmail.com>
 * Karissa <karissa.mckelvey@gmail.com>
 * Craig <craigcitro@gmail.com>
+* Maëlle <maelle.salmon@yahoo.se>
