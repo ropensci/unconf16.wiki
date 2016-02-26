@@ -9,7 +9,7 @@
 * Gabor Csardi: :computer: [gaborcsardi](https://github.com/gaborcsardi), :bird: [gaborcsardi](https://twitter.com/gaborcsardi)
 * Gabriela de Queiroz: :computer: [gdequeiroz](https://github.com/gdequeiroz), :bird: [gdequeiroz](https://twitter.com/gdequeiroz)
 * Hadley Wickham: :computer: [hadley](https://github.com/hadley), :bird: [hadleywickham](https://twitter.com/hadleywickham)
-* Heidi Seibold: [HeidiSeibold](https://github.com/HeidiSeibold), :bird: [heidibaya](https://twitter.com/heidibaya)
+* Heidi Seibold: :computer: [HeidiSeibold](https://github.com/HeidiSeibold), :bird: [heidibaya](https://twitter.com/heidibaya)
 * Jeff Leek: :computer: [jtleek](https://github.com/jtleek), :bird: [jtleek](https://twitter.com/jtleek)
 * Jenny Bryan: :computer: [jennybc](https://github.com/jennybc), :bird: [JennyBryan](https://twitter.com/JennyBryan)
 * Jeroen Ooms: :computer: [jeroenooms](https://github.com/jeroenooms), :bird: [opencpu](https://twitter.com/opencpu)
