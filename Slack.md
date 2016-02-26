@@ -6,3 +6,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 
 * Person <email@address.com>
 * Heidi <heidi.seibold@uzh.ch>
+* Jillian <jdunic@gmail.com>
