@@ -5,3 +5,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 # Please add me to the rOpenSci slack:
 
 * Person <email@address.com>
+* Heidi <heidi.seibold@uzh.ch>
