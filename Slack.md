@@ -8,3 +8,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 * Heidi <heidi.seibold@uzh.ch>
 * Jillian <jdunic@gmail.com>
 * Thomas <thosjleeper@gmail.com>
+* Karissa <karissa.mckelvey@gmail.com>
