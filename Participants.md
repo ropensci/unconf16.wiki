@@ -2,6 +2,7 @@
 * Bob Rudis: :computer: [hrbrmstr](https://github.com/hrbrmstr), :bird: [hrbrmstr](https://twitter.com/hrbrmstr)
 * Carl Boettiger: :computer: [cboettig](https://github.com/cboettig), :bird: [cboettig](https://twitter.com/cboettig)
 * Craig Citro: :computer: [craigcitro](https://github.com/craigcitro), :bird: [craigcitro](https://twitter.com/craigcitro)
+* Daniel Emaasit: :computer: [emaasit](https://github.com/emaasit), :bird: [emaasit](https://twitter.com/emaasit)
 * David Robinson: :computer: [dgrtwo](https://github.com/dgrtwo), :bird: [drob](https://twitter.com/drob)
 * Diana Ly:
 * Elaine McKelvey: :computer: [eamcvey](https://github.com/eamcvey), :bird: [eamcvey](https://twitter.com/eamcvey)
