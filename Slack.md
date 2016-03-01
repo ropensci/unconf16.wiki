@@ -6,3 +6,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 
 * Daniel Emaasit <daniel.emaasit@gmail.com>
 * Melissa Guzman <guzman@zoology.ubc.ca>
+* Sean Kross <smk240@gmail.com>
