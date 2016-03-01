@@ -5,10 +5,3 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 # Please add me to the rOpenSci slack:
 
 * Person <email@address.com>
-* Heidi <heidi.seibold@uzh.ch>
-* Jillian <jdunic@gmail.com>
-* Thomas <thosjleeper@gmail.com>
-* Karissa <karissa.mckelvey@gmail.com>
-* Craig <craigcitro@gmail.com>
-* Maëlle <maelle.salmon@yahoo.se>
-* Jim <james.f.hester@gmail.com>
