@@ -34,3 +34,4 @@
 * Stefan Bache: :computer: [smbache](https://github.com/smbache), :bird: [stefanbache](https://twitter.com/stefanbache)
 * Thomas Leeper: :computer: [leeper](https://github.com/leeper), :bird: [thosjleeper](https://twitter.com/thosjleeper)
 * Tiffany Timbers: :computer: [ttimbers](https://github.com/ttimbers), :bird: [TiffanyTimbers](https://twitter.com/TiffanyTimbers)
+* François Michonneau: :computer: [fmichonneau](https://github.com/fmichonneau), :bird: [fmic_](https://twitter.com/fmic_)
