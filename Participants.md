@@ -28,6 +28,7 @@
 * Noam Ross: :computer: [noamross](https://github.com/noamross), :bird: [noamross](https://twitter.com/noamross)
 * Rich FitzJohn: :computer: [richfitz](https://github.com/richfitz), :bird: [rgfitzjohn](https://twitter.com/rgfitzjohn)
 * Scott Chamberlain: :computer: [sckott](https://github.com/sckott), :bird: [sckottie](https://twitter.com/sckottie)
+* Sean Kross: :computer: [seankross](https://github.com/seankross), :bird: [seankross](https://twitter.com/seankross)
 * Stefan Bache: :computer: [smbache](https://github.com/smbache), :bird: [stefanbache](https://twitter.com/stefanbache)
 * Thomas Leeper: :computer: [leeper](https://github.com/leeper), :bird: [thosjleeper](https://twitter.com/thosjleeper)
 * Tiffany Timbers: :computer: [ttimbers](https://github.com/ttimbers), :bird: [TiffanyTimbers](https://twitter.com/TiffanyTimbers)
