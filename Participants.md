@@ -1,5 +1,6 @@
 
 * Bob Rudis: :computer: [hrbrmstr](https://github.com/hrbrmstr), :bird: [hrbrmstr](https://twitter.com/hrbrmstr)
+* Brooke Anderson: :computer: [geanders](https://github.com/geanders), :bird: [gbwanderson](https://twitter.com/gbwanderson)
 * Carl Boettiger: :computer: [cboettig](https://github.com/cboettig), :bird: [cboettig](https://twitter.com/cboettig)
 * Craig Citro: :computer: [craigcitro](https://github.com/craigcitro), :bird: [craigcitro](https://twitter.com/craigcitro)
 * Daniel Emaasit: :computer: [emaasit](https://github.com/emaasit), :bird: [emaasit](https://twitter.com/emaasit)
@@ -24,6 +25,7 @@
 * Ken Benoit: :computer: [kbenoit](https://github.com/kbenoit), :bird: [kenbenoit](https://twitter.com/kenbenoit)
 * Maëlle Salmon: :computer: [masalmon](https://github.com/masalmon), :bird: [ma_salmon](https://twitter.com/ma_salmon)
 * Mika Braginsky: :computer: [mikabr](https://github.com/mikabr)
+* Melissa Guzman: :computer: [lmguzman](https://github.com/lmguzman), :bird: [lmguzmanu](https://twitter.com/lmguzmanu)
 * Nicole White: :computer: [nicolewhite](https://github.com/nicolewhite), :bird: [_nicolemargaret](https://twitter.com/_nicolemargaret)
 * Noam Ross: :computer: [noamross](https://github.com/noamross), :bird: [noamross](https://twitter.com/noamross)
 * Rich FitzJohn: :computer: [richfitz](https://github.com/richfitz), :bird: [rgfitzjohn](https://twitter.com/rgfitzjohn)
