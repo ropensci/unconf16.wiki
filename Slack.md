@@ -11,3 +11,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 * Karissa <karissa.mckelvey@gmail.com>
 * Craig <craigcitro@gmail.com>
 * Maëlle <maelle.salmon@yahoo.se>
+* Jim <james.f.hester@gmail.com>
