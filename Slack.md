@@ -5,3 +5,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 # Please add me to the rOpenSci slack:
 
 * Daniel Emaasit <daniel.emaasit@gmail.com>
+* Melissa Guzman <guzman@zoology.ubc.ca>
