@@ -8,6 +8,7 @@
 * Diana Ly:
 * Elaine McKelvey: :computer: [eamcvey](https://github.com/eamcvey), :bird: [eamcvey](https://twitter.com/eamcvey)
 * Erin LeDell: :computer: [ledell](https://github.com/ledell), :bird: [ledell](https://twitter.com/ledell)
+* François Michonneau: :computer: [fmichonneau](https://github.com/fmichonneau), :bird: [fmic_](https://twitter.com/fmic_)
 * Gabor Csardi: :computer: [gaborcsardi](https://github.com/gaborcsardi), :bird: [gaborcsardi](https://twitter.com/gaborcsardi)
 * Gabriela de Queiroz: :computer: [gdequeiroz](https://github.com/gdequeiroz), :bird: [gdequeiroz](https://twitter.com/gdequeiroz)
 * Hadley Wickham: :computer: [hadley](https://github.com/hadley), :bird: [hadleywickham](https://twitter.com/hadleywickham)
@@ -34,4 +35,3 @@
 * Stefan Bache: :computer: [smbache](https://github.com/smbache), :bird: [stefanbache](https://twitter.com/stefanbache)
 * Thomas Leeper: :computer: [leeper](https://github.com/leeper), :bird: [thosjleeper](https://twitter.com/thosjleeper)
 * Tiffany Timbers: :computer: [ttimbers](https://github.com/ttimbers), :bird: [TiffanyTimbers](https://twitter.com/TiffanyTimbers)
-* François Michonneau: :computer: [fmichonneau](https://github.com/fmichonneau), :bird: [fmic_](https://twitter.com/fmic_)
