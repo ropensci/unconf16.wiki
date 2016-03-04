@@ -31,6 +31,7 @@
 * Melissa Guzman: :computer: [lmguzman](https://github.com/lmguzman), :bird: [lmguzmanu](https://twitter.com/lmguzmanu)
 * Nicole White: :computer: [nicolewhite](https://github.com/nicolewhite), :bird: [_nicolemargaret](https://twitter.com/_nicolemargaret)
 * Noam Ross: :computer: [noamross](https://github.com/noamross), :bird: [noamross](https://twitter.com/noamross)
+* Ricardo Bion: :computer: [ricardo-bion](https://github.com/ricardo-bion), :bird: [ricardobion](https://twitter.com/ricardobion)
 * Rich FitzJohn: :computer: [richfitz](https://github.com/richfitz), :bird: [rgfitzjohn](https://twitter.com/rgfitzjohn)
 * Scott Chamberlain: :computer: [sckott](https://github.com/sckott), :bird: [sckottie](https://twitter.com/sckottie)
 * Sean Kross: :computer: [seankross](https://github.com/seankross), :bird: [seankross](https://twitter.com/seankross)
