@@ -23,6 +23,7 @@
 * JJ Allaire: :computer: [jjallaire](https://github.com/jjallaire)
 * Joe Cheng: :computer: [jcheng5](https://github.com/jcheng5), :bird: [jcheng](https://twitter.com/jcheng)
 * Julia Silge: :computer: [juliasilge](https://github.com/juliasilge), :bird: [juliasilge](https://twitter.com/juliasilge)
+* Julie Lowndes: :computer: [jules32](https://github.com/jules32), :bird: [juliesquid](https://twitter.com/juliesquid)
 * Karissa McKelvey: :computer: [karissa](https://github.com/karissa), :bird: [captainkmac](https://twitter.com/captainkmac)
 * Karthik Ram: :computer: [karthik](https://github.com/karthik), :bird: [_inundata](https://twitter.com/_inundata)
 * Ken Benoit: :computer: [kbenoit](https://github.com/kbenoit), :bird: [kenbenoit](https://twitter.com/kenbenoit)
