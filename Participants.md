@@ -40,3 +40,4 @@
 * Thomas Leeper: :computer: [leeper](https://github.com/leeper), :bird: [thosjleeper](https://twitter.com/thosjleeper)
 * Tiffany Timbers: :computer: [ttimbers](https://github.com/ttimbers), :bird: [TiffanyTimbers](https://twitter.com/TiffanyTimbers)
 * Ciera Martinez: :computer: [iamciera](https://github.com/iamciera), :bird: [cieraReports](https://twitter.com/CieraReports)
+* Tracy Teal :computer: [tracykteal](https://github.com/tracykteal), :bird: [tracykteal](https://twitter.com/tracykteal)
