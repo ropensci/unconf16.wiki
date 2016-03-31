@@ -6,4 +6,3 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 
 * New Person <email@domain.com>
 * elaine@transloc.com
-* brooke.anderson@colostate.edu
