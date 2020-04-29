@@ -8,4 +8,4 @@ If you are not on the [rOpenSci slack](https://ropensci.slack.com) add your emai
 * elaine@transloc.com
 * 1jasmynejackson@gmail.com
 * cedricphilippscherer@gmail.com
-* bencarr@gmail.com
+* bencarr bencarr@gmail.com @benjaminhccarr
